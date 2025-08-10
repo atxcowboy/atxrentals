@@ -1,0 +1,14 @@
+{
+  "name": "e-recht24/safe-sharing",
+  "description": "Shariff WordPress plugin",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "author's name",
+      "email": "email@example.com"
+    }
+  ],
+  "require": {
+    "yahnis-elsts/plugin-update-checker": "v4.11"
+  }
+}
